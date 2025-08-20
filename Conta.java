@@ -1,0 +1,40 @@
+package POO4;
+
+public class Conta {
+
+	int id;
+    String tipo;
+    double saldo;
+
+    public int getId() {
+		return id;
+	}
+
+	public void setId(int id) {
+		this.id = id;
+	}
+
+	public String getTipo() {
+		return tipo;
+	}
+
+	public void setTipo(String tipo) {
+		this.tipo = tipo;
+	}
+
+	public double getSaldo() {
+		return saldo;
+	}
+
+	public void setSaldo(double saldo) {
+		this.saldo = saldo;
+	}
+
+	public void sacar(String valor) {
+        System.out.println("Saque de R$ " + valor + " realizado!");
+    }
+
+    public void depositar(String valor) {
+        System.out.println("Depósito de R$ " + valor + " realizado!");
+    }
+}
