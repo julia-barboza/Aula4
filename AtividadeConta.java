@@ -15,7 +15,8 @@ public class AtividadeConta {
 		System.out.println("Saldo: R$ " + conta.saldo);
 
 		
-		conta.sacar("200");
-		conta.depositar("500");
+		conta.sacar(200);
+		conta.depositar(500);
 	}
+
 }
